@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cn-history-academic-mcp"
+version = "1.0.0"
+description = "中文历史学学术文献多源检索、史学核心期刊过滤、学术史分析与引文格式化 MCP 服务"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "mcp>=1.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+cn-history-academic-mcp = "cn_history_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "history-search": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp>=1.2.0",
+        "python",
+        "scripts/server.py"
+      ],
+      "env": {
+        "ACADEMIC_CONTACT_EMAIL": ""
+      }
+    }
+  }
+}

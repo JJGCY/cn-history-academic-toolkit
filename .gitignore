@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv*/
+.pytest_cache/
+dist/
+build/
+dist-releases/
+本机已生成的MCP配置.txt
+.DS_Store
+Thumbs.db

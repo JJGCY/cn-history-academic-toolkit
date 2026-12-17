@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "cn-history-academic": {
+      "command": "<替换为你本机项目路径>\\mcp-servers\\cn-history-academic-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "cn_history_mcp.server"
+      ],
+      "env": {
+        "PYTHONPATH": "<替换为你本机项目路径>\\mcp-servers\\cn-history-academic-mcp\\src",
+        "ACADEMIC_CONTACT_EMAIL": "<可选：填入你的邮箱以启用OpenAlex/CrossRef Polite Pool>",
+        "AMINER_API_KEY": ""
+      }
+    }
+  }
+}
